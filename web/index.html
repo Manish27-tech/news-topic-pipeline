@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Topic Classifier</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <span class="eyebrow">20 Newsgroups · NLP pipeline</span>
+      <h1>What is this post about?</h1>
+      <p>Paste a newsgroup message and the model will rank the twenty most likely topics.</p>
+    </header>
+
+    <section id="status" class="status">Checking model status…</section>
+
+    <section class="workspace">
+      <form id="predict-form" class="card composer">
+        <div class="composer-head">
+          <h2>Message</h2>
+          <span id="char-count">0 characters</span>
+        </div>
+        <textarea id="text" name="text" rows="11" placeholder="Paste a message here, for example a post about a spacecraft launch or a hockey game…" required></textarea>
+        <div class="examples">
+          <span>Try an example:</span>
+          <button type="button" data-example="0">Space</button>
+          <button type="button" data-example="1">Hockey</button>
+          <button type="button" data-example="2">Computing</button>
+        </div>
+        <div class="actions">
+          <button type="submit" class="primary">Classify message</button>
+          <span class="hint">Top 4 topics shown</span>
+        </div>
+      </form>
+
+      <section class="card result">
+        <h2>Prediction</h2>
+        <div id="result-empty" class="empty">Your topic ranking will appear here.</div>
+        <div id="result" hidden>
+          <div class="label" id="result-label"></div>
+          <div class="meta" id="result-meta"></div>
+          <div id="bars" class="bars"></div>
+        </div>
+      </section>
+    </section>
+
+    <section class="cards">
+      <article><span>Model</span><strong id="model-name">—</strong></article>
+      <article><span>Accuracy</span><strong id="model-accuracy">—</strong></article>
+      <article><span>Macro F1</span><strong id="model-f1">—</strong></article>
+      <article><span>Top-3</span><strong id="model-top3">—</strong></article>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
