@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the repository."
+title: "News Topic Pipeline"
+version: 1.0.0
+date-released: "2026-12-01"
+authors:
+  - family-names: "Pandey"
+    given-names: "Manish"
+repository-code: "https://github.com/Manish27-tech/news-topic-pipeline"
+license: MIT
